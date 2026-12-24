@@ -1,0 +1,14 @@
+{
+  "name": "spec-flow-marketplace",
+  "description": "Hayatu's own marketplace, for the spec-flow plugin.",
+  "owner": {
+    "name": "Hayatu"
+  },
+  "plugins": [
+    {
+      "name": "spec-flow",
+      "source": "./",
+      "description": "Conversation to PRD, PRD to tickets, spec per ticket with a gap check, then handoff to implementer/reviewer agent pairs."
+    }
+  ]
+}

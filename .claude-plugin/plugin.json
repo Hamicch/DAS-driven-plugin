@@ -1,0 +1,10 @@
+{
+  "name": "spec-flow",
+  "version": "0.1.0",
+  "description": "Hayatu's spec-driven flow: conversation to PRD, PRD to tickets, spec per ticket with a gap check, then handoff to implementer/reviewer agent pairs.",
+  "author": {
+    "name": "Hayatu",
+    "url": "https://github.com/Hamicch"
+  },
+  "repository": "https://github.com/Hamicch/DAS-driven-plugin"
+}
